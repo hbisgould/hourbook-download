@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HourBook</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root {
+    --bg: #f4f2ec; --card: #ffffff; --ink: #1d1a14; --muted: #6b6558; --line: #e3dfd4;
+    --yellow-soft: #fff4cc; --pill: #efece4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17150f; --card: #221f18; --ink: #f1ede3; --muted: #a49d8c; --line: #38342a;
+      --yellow-soft: #3a3011; --pill: #2d2a22;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 16px 64px; }
+  .frame { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+  .hero { text-align: center; padding: 56px 20px 36px; background: linear-gradient(180deg, var(--yellow-soft), transparent); }
+  .hero img { width: 120px; height: 120px; border-radius: 28px; display: block; margin: 0 auto 18px; box-shadow: 0 12px 24px rgba(0,0,0,.18); }
+  .hero h1 { font-size: 38px; margin: 0; letter-spacing: -.02em; }
+  .hero p { color: var(--muted); margin: 6px 0 22px; }
+  .btn { display: inline-flex; gap: 10px; align-items: center; background: var(--ink); color: var(--card); padding: 13px 24px; border-radius: 12px; font-weight: 600; text-decoration: none; }
+  .meta { margin-top: 12px; font-size: 13px; color: var(--muted); }
+  .hero .fine { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 8px 28px 32px; }
+  .panel { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .panel h2 { margin: 0 0 8px; font-size: 15px; }
+  .panel ol, .panel ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .panel li { margin: 4px 0; overflow-wrap: anywhere; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 99px; background: var(--pill); color: var(--muted); margin-left: 6px; vertical-align: 2px; }
+  .older { padding: 0 28px 28px; font-size: 13px; color: var(--muted); }
+  .older table { width: 100%; border-collapse: collapse; }
+  .older td { padding: 7px 0; border-top: 1px solid var(--line); }
+  .older td:last-child { text-align: right; white-space: nowrap; padding-left: 12px; vertical-align: top; }
+  .older a { color: var(--muted); }
+  @media (max-width: 640px) {
+    .grid { padding: 8px 16px 24px; }
+    .older { padding: 0 16px 20px; }
+    .hero h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="frame">
+    <div class="hero">
+      <img src="icon.png" alt="HourBook icon" width="120" height="120">
+      <h1>HourBook</h1>
+      <p>Time tracking and month-end billing for a solo CPA practice</p>
+      <a class="btn" href="https://github.com/hbisgould/hourbook/releases/download/v0.1.2/HourBook-0.1.2.zip">&#11015;&nbsp; Download for Mac</a>
+      <div class="meta">Version 0.1.2 · 27 Nov 2026 · macOS 15 or later · 1.3 MB</div>
+      <p class="fine">The download works when you're signed in to GitHub.</p>
+    </div>
+    <div class="grid">
+      <div class="panel">
+        <h2>What's new in 0.1.2</h2>
+        <ul>
+          <li>Updates now keep the same app identity, so macOS stops asking for Keychain access after each update. The app also no longer waits on that prompt before opening its window.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>First time on a Mac <span class="tag">once</span></h2>
+        <ol>
+          <li>Open the download and drag HourBook into Applications</li>
+          <li>Right-click HourBook &rarr; Open</li>
+          <li>Firm settings &rarr; Updates &rarr; paste your update key</li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h2>Already installed?</h2>
+        <ul>
+          <li>Nothing to do. HourBook checks every day and offers the update itself.</li>
+          <li>Or choose HourBook &rarr; Check for Updates&hellip;</li>
+        </ul>
+      </div>
+    </div>
+    <div class="older">
+      <table>
+        <tr><td><a href="https://github.com/hbisgould/hourbook/releases/download/v0.1.1/HourBook-0.1.1.zip">0.1.1 · Shows the installed version at the bottom of the sidebar. (Also our first test of in-app updates.)</a></td><td>27 Nov 2026</td></tr>
+        <tr><td><a href="https://github.com/hbisgould/hourbook/releases/download/v0.1.0/HourBook-0.1.0.zip">0.1.0 · First version: time capture (day view, quick-add, overlap fixer, menu bar timer, month grid, clients and entities, settings) and in-app updates.</a></td><td>27 Nov 2026</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>
